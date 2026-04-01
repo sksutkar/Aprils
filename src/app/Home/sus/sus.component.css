@@ -1,0 +1,74 @@
+/* Background */
+body {
+    background: linear-gradient(to right, #4facfe, #00f2fe);
+    min-height: 100vh;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+/* Form Card */
+.user-form-container {
+    width: 420px;
+    margin: 40px auto;
+    padding: 25px 30px;
+    border-radius: 15px;
+    background: white;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+}
+
+/* Title */
+.user-form-container h2 {
+    text-align: center;
+    margin-bottom: 20px;
+    color: #333;
+    font-weight: bold;
+}
+
+/* Labels */
+.user-form-container label {
+    font-weight: 500;
+    margin-bottom: 5px;
+}
+
+/* Inputs */
+.form-control {
+    border-radius: 8px;
+    padding: 10px;
+    border: 1px solid #ccc;
+    transition: 0.3s;
+}
+
+.form-control:focus {
+    border-color: #667eea;
+    box-shadow: 0 0 5px rgba(102,126,234,0.5);
+}
+
+/* Radio buttons */
+.form-check-label {
+    margin-right: 15px;
+}
+
+/* Submit Button */
+.btn-primary {
+    background: linear-gradient(to right, #667eea, #764ba2);
+    border: none;
+    padding: 8px 18px;
+    border-radius: 8px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.btn-primary:hover {
+    transform: scale(1.05);
+    background: linear-gradient(to right, #ff758c, #ff7eb3);
+}
+
+/* Secondary Button */
+.btn-secondary {
+    border-radius: 8px;
+    padding: 8px 18px;
+}
+
+/* Error Text */
+.text-danger {
+    font-size: 13px;
+}

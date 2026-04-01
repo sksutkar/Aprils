@@ -1,0 +1,16 @@
+
+<nav class="navbar navbar-expand-lg">
+  <div class="container-fluid">
+    <a class="navbar-brand">My App</a>
+
+    <div class="navbar-nav">
+      <a class="nav-link" routerLink="/sus">Sus User</a>
+      <a class="nav-link" routerLink="/sus-list">Sus List</a>
+      <a class="nav-link" routerLink="/Login">Login List</a>
+      <a class="nav-link" (click)="logout()">LogOut</a>
+    </div>
+  </div>
+</nav>
+
+<!-- Child pages load here -->
+<router-outlet></router-outlet>

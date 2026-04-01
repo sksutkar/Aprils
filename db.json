@@ -1,0 +1,28 @@
+{
+  "login": [
+    {
+      "id": "b933",
+      "user": "swapnil",
+      "user_email": "swapnilsutkar7123@gmail.com",
+      "mobile": "9359071566",
+      "password": "asdfghj"
+    }
+  ],
+  "Sus": [
+    {
+      "userName": "swapnil  sutkar",
+      "gender": "male",
+      "phoneNo": "9359071566",
+      "email": "swapnilsutkar7123@gmail.com",
+      "id": "084f"
+    },
+    {
+      "userName": "vishal sutkar",
+      "gender": "male",
+      "phoneNo": "8010360734",
+      "email": "vishalsutkar@gmail.com",
+      "id": "d512"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
